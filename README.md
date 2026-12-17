@@ -1,2 +1,3 @@
+# NAVRA WAY Edge AI — Stage 7 prototype
+Upload all files including hidden .github folder to a private GitHub repository. Actions > Build NAVRA WAY APK > Run workflow (or push). Download artifact, unzip and install debug APK on Android 14. Build has not been executed locally. Keep app foreground; stop IP Webcam first. Connect phone to private hotspot. Open http://PHONE_IP:5000/status and /detect, /stream (annotated), /video (raw). POST /tts JSON {"text":"Welcome","lang":"en-IN"}; POST /wheelchair/toggle {"enabled":true} is advisory only. No motor commands. HTTP is unauthenticated; isolated trusted network only. No production use. CPU model, approximately 5 FPS maximum target; actual performance untested. Existing backend integration not included; verify API compatibility before changing firmware. Debug signing is for testing only.
 # NAVRA-WAY-EDGE-AI
-Mobile Edge AI application for RAILBOT G42
